@@ -10,6 +10,9 @@ This project is a **computer network simulation** developed as part of the AOL (
 ## File Structure
 
 ```
+├── AOL COMPUTER NETWORK PPT.pdf
+├── CISCO AOL.pkt
+└── LAPORAN AOL COMPUTER NETWORK.pdf
 ```
 
 ## Features
